@@ -1,0 +1,28 @@
+name: Valida contenuti
+
+# Il validatore è quello dell'immagine in produzione: la stessa versione di codice
+# che pubblicherà questi testi. Nessun toolchain da installare in questo repo.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  valida:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Valida con l'immagine di produzione
+        run: |
+          docker run --rm \
+            -w /app \
+            -v "$PWD/content:/app/content:ro" \
+            -v "$PWD/covers:/app/covers:ro" \
+            --entrypoint /app/lyrica \
+            filippogrande/lyrica:latest valida
