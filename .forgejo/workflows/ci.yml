@@ -1,0 +1,37 @@
+name: CI (PR)
+
+# Il contenuto è l'unica cosa che si può rompere qui: si valida con il
+# validatore dell'immagine di produzione, la stessa che pubblica i testi.
+#
+# `docker cp` invece di un bind mount: il runner usa dind, e un `-v $PWD/...`
+# punterebbe al filesystem del demone, non al workspace del job.
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+jobs:
+  valida:
+    name: Valida i contenuti
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Valida con l'immagine di produzione
+        run: |
+          set -euo pipefail
+          docker pull filippogrande/lyrica:latest
+          docker create --name valida -w /app --entrypoint /app/lyrica \
+            filippogrande/lyrica:latest valida
+          docker cp content valida:/app/content
+          docker cp covers valida:/app/covers
+          docker start -a valida >/tmp/valida.log 2>&1 || true
+          cat /tmp/valida.log
+          CODE="$(docker wait valida)"
+          docker rm -f valida >/dev/null
+          exit "$CODE"
