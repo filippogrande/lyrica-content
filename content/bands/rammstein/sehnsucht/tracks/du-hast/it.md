@@ -1,0 +1,49 @@
+---
+lang: it
+role: translation
+translator: Filippo
+stanzas:
+    - lines:
+        - Tu, tu hai, tu hai me
+        - Tu, tu hai, tu hai me
+        - Tu, tu hai, tu hai me
+        - Tu, tu hai, tu hai me
+    - lines:
+        - Tu, tu hai, tu hai me, tu hai me
+        - Tu mi hai chiesto, tu mi hai chiesto
+        - Tu mi hai chiesto e io non ho detto nulla
+    - lines:
+        - Vuoi essere fedele a lei
+        - Per tutti i giorni, finché la morte non vi separi?
+        - (Sì) No
+        - (Sì) No
+        - Vuoi essere fedele a lei
+        - Per tutti i giorni, finché la morte non vi separi?
+        - (Sì) No
+        - (Sì) No
+    - lines:
+        - Tu, tu hai, tu hai me
+        - Tu, tu hai, tu hai me
+    - lines:
+        - Tu, tu hai, tu hai me, tu hai me
+        - Tu mi hai chiesto, tu mi hai chiesto
+        - Tu mi hai chiesto e io non ho detto nulla
+    - lines:
+        - Vuoi essere fedele a lei
+        - Per tutti i giorni, finché la morte non vi separi?
+        - (Sì) No
+        - (Sì) No
+        - Vuoi essere fedele a lei
+        - Per tutti i giorni, finché la morte non vi separi?
+        - (Sì) No
+        - (Sì) No
+    - lines:
+        - Vuoi essere fedele a lei
+        - Per sempre
+        - (Sì) No
+        - (Sì) No
+        - Vuoi amarla anche nei giorni
+        - Difficili, finché la morte non vi separi?
+        - (Sì) No
+        - (Sì) No
+---

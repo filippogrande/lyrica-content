@@ -1,0 +1,46 @@
+---
+lang: it
+role: translation
+translator: Filippo
+stanzas:
+    - lines:
+        - Puniscimi, puniscimi
+        - La paglia diventa oro e l'oro diventa pietra
+        - La tua grandezza mi rende piccolo
+        - Puoi essere il mio punitore, sì
+    - lines:
+        - Il Signore prende
+        - Il Signore dà
+    - lines:
+        - Puniscimi, puniscimi
+        - Tu dici sì e io penso no
+        - Chiudimi dentro la tua preghiera
+        - Prima che il vento soffi più freddo
+    - lines:
+        - La tua grandezza mi rende piccolo
+        - Puoi essere il mio punitore
+        - Puoi essere il mio punitore
+        - Puoi essere il mio punitore
+    - lines:
+        - La tua grandezza mi rende piccolo
+        - Puoi essere il mio punitore
+        - Puoi essere il mio punitore
+    - lines:
+        - La tua grandezza mi rende piccolo
+        - Puoi essere il mio punitore
+        - Puoi essere il mio punitore
+        - Puoi essere il mio punitore
+        - La tua grandezza lo rende piccolo
+        - Sarai la mia punizione
+        - Il Signore prende, il Signore dà
+        - Ma dà solo a colui che ama
+    - lines:
+        - Puniscimi
+        - Puniscimi
+        - Puniscimi
+        - Puniscimi
+        - Puniscimi
+        - Puniscimi
+        - Puniscimi
+        - Puniscimi
+---

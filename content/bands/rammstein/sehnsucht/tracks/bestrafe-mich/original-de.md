@@ -1,0 +1,45 @@
+---
+lang: de
+role: original
+stanzas:
+    - lines:
+        - Bestrafe mich, bestrafe mich
+        - Stroh wird Gold und Gold wird Stein
+        - Deine Größe macht mich klein
+        - Du darfst mein Bestrafer sein, ja
+    - lines:
+        - Der Herrgott nimmt
+        - Der Herrgott gibt
+    - lines:
+        - Bestrafe mich, bestrafe mich
+        - Du meinst ja und ich denk' nein
+        - Schließ mich ein in dein Gebet
+        - Bevor der Wind noch kälter weht
+    - lines:
+        - Deine Größe macht mich klein
+        - Du darfst mein Bestrafer sein
+        - Du darfst mein Bestrafer sein
+        - Du darfst mein Bestrafer sein
+    - lines:
+        - Deine Größe macht mich klein
+        - Du darfst mein Bestrafer sein
+        - Du darfst mein Bestrafer sein
+    - lines:
+        - Deine Größe macht mich klein
+        - Du darfst mein Bestrafer sein
+        - Du darfst mein Bestrafer sein
+        - Du darfst mein Bestrafer sein
+        - Deine Größe macht ihn klein
+        - Du wirst meine Strafe sein
+        - Der Herrgott nimmt, der Herrgott gibt
+        - Doch gibt er nur dem, den er auch liebt
+    - lines:
+        - Bestrafe mich
+        - Bestrafe mich
+        - Bestrafe mich
+        - Bestrafe mich
+        - Bestrafe mich
+        - Bestrafe mich
+        - Bestrafe mich
+        - Bestrafe mich
+---
