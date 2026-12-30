@@ -1,0 +1,51 @@
+---
+lang: it
+role: translation
+translator: Filippo
+stanzas:
+    - lines:
+        - '"Inchinatevi!", vi ordino'
+        - Voltate il volto via da me
+        - Il tuo viso non mi interessa
+        - Inchinatevi!
+    - lines:
+        - Un bipede su tutte e quattro le zampe
+        - Lo porto a passeggio
+        - Lungo il corridoio a passo lento
+        - Sono deluso
+        - Ora mi viene incontro all'indietro
+        - Il miele gli si attacca alla fascia
+        - Sono deluso
+        - Deluso completamente
+    - lines:
+        - Inchinatevi!
+        - Inchinatevi!
+        - Inchinatevi!
+        - Inchinatevi!
+    - lines:
+        - Il viso non mi interessa
+    - lines:
+        - Il bipede si è inchinato
+        - Si è messo in una bella luce
+        - Gli mostro quello che si può fare
+        - E comincio a piangere
+        - Il bipede balbetta una preghiera
+        - Per paura, perché sto peggio
+        - Prova a inchinarsi ancora di più
+        - Le lacrime gli corrono lungo la schiena
+    - lines:
+        - Inchinatevi!
+        - Inchinatevi!
+        - Inchinatevi!
+        - Inchinatevi!
+    - lines:
+        - '"Inchinatevi!", vi ordino'
+        - Voltate il volto via da me
+        - Il tuo viso non mi interessa
+        - Inchinatevi ancora una volta!
+    - lines:
+        - Inchinatevi!
+        - Inchinatevi!
+        - Inchinatevi!
+        - Inchinatevi!
+---

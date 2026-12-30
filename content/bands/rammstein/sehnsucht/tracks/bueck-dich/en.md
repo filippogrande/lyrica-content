@@ -1,0 +1,51 @@
+---
+lang: en
+role: translation
+translator: Filippo
+stanzas:
+    - lines:
+        - I command you to bend over
+        - Turn your face away from me
+        - I don't care about your face
+        - Bend over!
+    - lines:
+        - A biped on all fours
+        - I take him on a stroll
+        - Along the hallway in an amble
+        - I am disappointed
+        - Now he approaches me backwards
+        - Honey gets stuck on the garter
+        - I am disappointed
+        - Totally disappointed
+    - lines:
+        - Bend over!
+        - Bend over!
+        - Bend over!
+        - Bend over!
+    - lines:
+        - I have no interest in the face
+    - lines:
+        - The biped has bent over
+        - Moved into a good light
+        - I show him what one can do
+        - And I start to cry
+        - The biped babbles a prayer
+        - Frightened because I'm doing worse
+        - Tries to bend over even further
+        - Tears are running up the back
+    - lines:
+        - Bend over!
+        - Bend over!
+        - Bend over!
+        - Bend over!
+    - lines:
+        - I command you to bend over
+        - Turn your face away from me
+        - I don't care about your face
+        - Bend over once again!
+    - lines:
+        - Bend over!
+        - Bend over!
+        - Bend over!
+        - Bend over!
+---

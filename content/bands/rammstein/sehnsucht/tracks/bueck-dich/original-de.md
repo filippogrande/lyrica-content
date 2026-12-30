@@ -1,0 +1,50 @@
+---
+lang: de
+role: original
+stanzas:
+    - lines:
+        - '"Bück dich!", befehl'' ich dir'
+        - Wende dein' Antlitz ab von mir
+        - Dein Gesicht ist mir egal
+        - Bück dich!
+    - lines:
+        - Ein Zweibeiner auf allen Vieren
+        - Ich führe ihn spazieren
+        - Im Passgang den Flur entlang
+        - Ich bin enttäuscht
+        - Jetzt kommt er rückwärts mir entgegen
+        - Honig bleibt am Strumpfband kleben
+        - Ich bin enttäuscht
+        - Total enttäuscht
+    - lines:
+        - Bück dich!
+        - Bück dich!
+        - Bück dich!
+        - Bück dich!
+    - lines:
+        - Das Gesicht interessiert mich nicht
+    - lines:
+        - Der Zweibeiner hat sich gebückt
+        - In ein gutes Licht gerückt
+        - Zeig' ich ihm, was man machen kann
+        - Und fang' dabei zu weinen an
+        - Der Zweifuß stammelt ein Gebet
+        - Aus Angst, weil es mir schlechter geht
+        - Versucht sich tiefer noch zu bücken
+        - Tränen laufen hoch den Rücken
+    - lines:
+        - Bück dich!
+        - Bück dich!
+        - Bück dich!
+        - Bück dich!
+    - lines:
+        - '"Bück dich!", befehl'' ich dir'
+        - Wende dein' Antlitz ab von mir
+        - Dein Gesicht ist mir egal
+        - Bück dich noch einmal!
+    - lines:
+        - Bück dich!
+        - Bück dich!
+        - Bück dich!
+        - Bück dich!
+---
