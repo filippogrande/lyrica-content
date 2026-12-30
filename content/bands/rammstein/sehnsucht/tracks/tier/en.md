@@ -1,0 +1,56 @@
+---
+lang: en
+role: translation
+translator: Filippo
+stanzas:
+    - lines:
+        - What does a man do
+        - What does a man do
+        - Who can't tell the difference
+        - Between human and animal? What?
+        - He will go to his daughter
+        - She is beautiful and young in years
+        - And then, like a dog, he will
+        - Mate with his own flesh and blood
+    - lines:
+        - What do you do?
+        - What do you feel?
+        - What are you?
+        - But an animal
+        - Animal, animal, animal
+    - lines:
+        - What does the woman do
+        - What does the woman do
+        - Who can't tell the difference
+        - Between animal and man
+        - She dips the quill in his blood
+        - And write herself a letter
+        - Lifeless lines to her childhood
+        - When her father slept by her
+    - lines:
+        - What do you do?
+        - What do you feel?
+        - What are you?
+        - But an animal
+        - Animal, animal, animal
+        - Animal, animal, animal
+        - Animal, animal, animal
+        - Animal, animal, animal
+    - lines:
+        - What do you do?
+        - What do you feel?
+        - What are you?
+        - But an animal
+        - What do you do?
+        - What do you feel?
+        - What are you?
+        - But an animal
+        - What do you do? (Animal)
+        - What do you feel? (Animal)
+        - What are you? (Animal)
+        - But an animal
+        - What do you do? (Animal)
+        - What do you feel? (Animal)
+        - What are you? (Animal)
+        - But an
+---

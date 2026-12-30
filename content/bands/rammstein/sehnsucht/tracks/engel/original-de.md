@@ -1,0 +1,42 @@
+---
+lang: de
+role: original
+stanzas:
+    - lines:
+        - Wer zu Lebzeit gut auf Erden
+        - Wird nach dem Tod ein Engel werden
+        - Den Blick gen Himmel fragst du dann
+        - Warum man sie nicht sehen kann
+    - lines:
+        - Erst, wenn die Wolken schlafen gehen
+        - Kann man uns am Himmel seh'n
+        - Wir haben Angst und sind allein
+        - Gott weiß, ich will kein Engel sein
+    - lines:
+        - Sie leben hinterm Sonnenschein
+        - Getrennt von uns unendlich weit
+        - Sie müssen sich an Sterne krallen (Ganz fest)
+        - Damit sie nicht vom Himmel fallen
+    - lines:
+        - Erst, wenn die Wolken schlafen gehen
+        - Kann man uns am Himmel seh'n
+        - Wir haben Angst und sind allein
+        - Gott weiß, ich will kein Engel sein
+    - lines:
+        - Erst, wenn die Wolken schlafen gehen
+        - Kann man uns am Himmel seh'n
+        - Wir haben Angst und sind allein
+        - Gott weiß, ich will kein Engel sein
+        - Gott weiß, ich will kein Engel sein
+        - Gott weiß, ich will kein Engel sein
+    - lines:
+        - Erst, wenn die Wolken schlafen gehen
+        - Kann man uns am Himmel seh'n
+        - Wir haben Angst und sind allein
+        - Gott weiß, ich will kein Engel sein
+        - Gott weiß, ich will kein Engel sein
+        - Gott weiß, ich will kein Engel sein
+        - Gott weiß, ich will kein Engel sein
+        - Gott weiß, ich will kein Engel sein
+        - Gott weiß, ich will kein Engel sein
+---

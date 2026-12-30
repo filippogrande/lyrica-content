@@ -1,0 +1,43 @@
+---
+lang: it
+role: translation
+translator: Filippo
+stanzas:
+    - lines:
+        - Chi in vita è stato buono sulla terra
+        - Dopo la morte diventerà un angelo
+        - Alzi lo sguardo al cielo e poi chiedi
+        - Perché non li si vede
+    - lines:
+        - Solo quando le nuvole vanno a dormire
+        - Ci si può vedere in cielo
+        - Abbiamo paura e siamo soli
+        - Dio sa che non voglio essere un angelo
+    - lines:
+        - Vivono dietro il sole
+        - Separati da noi, infinitamente lontani
+        - Devono aggrapparsi alle stelle (Molto stretto)
+        - Per non cadere dal cielo
+    - lines:
+        - Solo quando le nuvole vanno a dormire
+        - Ci si può vedere in cielo
+        - Abbiamo paura e siamo soli
+        - Dio sa che non voglio essere un angelo
+    - lines:
+        - Solo quando le nuvole vanno a dormire
+        - Ci si può vedere in cielo
+        - Abbiamo paura e siamo soli
+        - Dio sa che non voglio essere un angelo
+        - Dio sa che non voglio essere un angelo
+        - Dio sa che non voglio essere un angelo
+    - lines:
+        - Solo quando le nuvole vanno a dormire
+        - Ci si può vedere in cielo
+        - Abbiamo paura e siamo soli
+        - Dio sa che non voglio essere un angelo
+        - Dio sa che non voglio essere un angelo
+        - Dio sa che non voglio essere un angelo
+        - Dio sa che non voglio essere un angelo
+        - Dio sa che non voglio essere un angelo
+        - Dio sa che non voglio essere un angelo
+---
