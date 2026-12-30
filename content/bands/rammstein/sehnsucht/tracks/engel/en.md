@@ -1,0 +1,43 @@
+---
+lang: en
+role: translation
+translator: Filippo
+stanzas:
+    - lines:
+        - Who in their lifetime is good on Earth
+        - Will become an angel after death
+        - You look to the sky and ask
+        - Why can't you see them
+    - lines:
+        - Only once the clouds have gone to sleep
+        - Can you see us in the sky
+        - We are afraid and alone
+        - Because God knows I don't want to be an angel
+    - lines:
+        - They live behind the sunshine
+        - Separated from us, infinitely far
+        - They must cling to the stars (Very tightly)
+        - So they don't fall from the sky
+    - lines:
+        - Only once the clouds have gone to sleep
+        - Can you see us in the sky
+        - We are afraid and alone
+        - Because God knows I don't want to be an angel
+    - lines:
+        - Only once the clouds have gone to sleep
+        - Can you see us in the sky
+        - We are afraid and alone
+        - Because God knows I don't want to be an angel
+        - Because God knows I don't want to be an angel
+        - Because God knows I don't want to be an angel
+    - lines:
+        - Only once the clouds have gone to sleep
+        - Can you see us in the sky
+        - We are afraid and alone
+        - Because God knows I don't want to be an angel
+        - Because God knows I don't want to be an angel
+        - Because God knows I don't want to be an angel
+        - Because God knows I don't want to be an angel
+        - Because God knows I don't want to be an angel
+        - Because God knows I don't want to be an angel
+---

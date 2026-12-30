@@ -1,0 +1,46 @@
+---
+lang: en
+role: translation
+translator: Filippo
+stanzas:
+    - lines:
+        - Punish me, punish me
+        - Straw becomes gold and gold becomes stone
+        - Your size makes me small
+        - You may be my punisher
+    - lines:
+        - The lord takes
+        - The lord gives
+    - lines:
+        - Punish me, punish me
+        - You say yes and I think no
+        - Include me in your prayer
+        - Before the wind blows even colder
+    - lines:
+        - Your size makes me small
+        - You may be my punisher
+        - You may be my punisher
+        - You may be my punisher
+    - lines:
+        - Your size makes me small
+        - You may be my punisher
+        - You may be my punisher
+    - lines:
+        - Your size makes me small
+        - You may be my punisher
+        - You may be my punisher
+        - You may be my punisher
+        - Your size makes him small
+        - You will be my punishment
+        - The lord takes, the lord gives
+        - But he only give to those who he loves
+    - lines:
+        - Punish me
+        - Punish me
+        - Punish me
+        - Punish me
+        - Punish me
+        - Punish me
+        - Punish me
+        - Punish me
+---

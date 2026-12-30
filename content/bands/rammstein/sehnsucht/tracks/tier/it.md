@@ -1,0 +1,56 @@
+---
+lang: it
+role: translation
+translator: Filippo
+stanzas:
+    - lines:
+        - Che cosa fa un uomo
+        - Che cosa fa un uomo
+        - Che non sa distinguere
+        - Tra uomo e animale? Cosa?
+        - Andrà da sua figlia
+        - Lei è bella e giovane d'anni
+        - E poi diventerà come un cane
+        - E si accopierà col proprio sangue e carne
+    - lines:
+        - Che cosa fai?
+        - Che cosa provi?
+        - Che cosa sei?
+        - Ma soltanto un animale
+        - Animale, animale, animale
+    - lines:
+        - Che cosa fa la donna
+        - Che cosa fa la donna
+        - Che non sa distinguere
+        - Tra animale e uomo
+        - Immerge la penna nel suo sangue
+        - Si scrive da sé una lettera
+        - Righe svuotate all'infanzia
+        - Mentre il padre dormiva con lei
+    - lines:
+        - Che cosa fai?
+        - Che cosa provi?
+        - Che cosa sei?
+        - Ma soltanto un animale
+        - Animale, animale, animale
+        - Animale, animale, animale
+        - Animale, animale, animale
+        - Animale, animale, animale
+    - lines:
+        - Che cosa fai?
+        - Che cosa provi?
+        - Che cosa sei?
+        - Ma soltanto un animale
+        - Che cosa fai?
+        - Che cosa provi?
+        - Che cosa sei?
+        - Ma soltanto un animale
+        - Che cosa fai? (Animale)
+        - Che cosa provi? (Animale)
+        - Che cosa sei? (Animale)
+        - Ma soltanto un animale
+        - Che cosa fai? (Animale)
+        - Che cosa provi? (Animale)
+        - Che cosa sei? (Animale)
+        - Ma soltanto un
+---

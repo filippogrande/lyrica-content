@@ -1,0 +1,41 @@
+---
+lang: it
+role: translation
+translator: Filippo
+stanzas:
+    - lines:
+        - Lascia cavalcare la tua lacrima sul mento fino all'Africa
+        - Nel grembo della leonessa, dove un tempo ero a casa
+        - Tra le tue lunghe gambe, cerco la neve dell'anno scorso
+        - Ma la neve non c'è più
+    - lines:
+        - Lascia cavalcare la tua lacrima sulle nuvole senza fortuna
+        - Il grande uccello ritira dolcemente la testa nel suo nascondiglio
+        - Tra le tue lunghe gambe, cerco la sabbia dell'anno scorso
+        - Ma la sabbia non c'è più
+    - lines:
+        - La nostalgia si nasconde come un insetto
+        - Nel sonno non ti accorgi che ti punge
+        - Non sarò felice da nessuna parte, il dito scivola verso il Messico
+        - Ma affonda nell'oceano, la nostalgia è così crudele
+    - lines:
+        - Nostalgia!
+        - Nostalgia!
+        - Nostalgia!
+        - Nostalgia!
+        - Nostalgia!
+        - Nostalgia!
+    - lines:
+        - La nostalgia si nasconde come un insetto
+        - Nel sonno non ti accorgi che ti punge
+        - Non sarò felice da nessuna parte, il dito scivola verso il Messico
+        - Ma affonda nell'oceano, la nostalgia è così crudele
+    - lines:
+        - Nostalgia!
+        - Nostalgia!
+        - Nostalgia!
+        - Nostalgia!
+        - Nostalgia!
+        - Nostalgia!
+        - Nostalgia!
+---

@@ -1,0 +1,40 @@
+---
+lang: de
+role: original
+stanzas:
+    - lines:
+        - Lass mich deine Träne reiten übers Kinn nach Afrika
+        - Wieder in den Schoß der Löwin, wo ich einst zu Hause war
+        - Zwischen deine langen Beine, such den Schnee vom letzten Jahr
+        - Doch es ist kein Schnee mehr da
+    - lines:
+        - Lass mich deine Träne reiten über Wolken ohne Glück
+        - Der große Vogel schiebt den Kopf sanft in sein Versteck zurück
+        - Zwischen deine langen Beine, such den Sand vom letzten Jahr
+        - Doch es ist kein Sand mehr da
+    - lines:
+        - Sehnsucht versteckt sich wie ein Insekt
+        - Im Schlafe merkst du nicht, dass es dich sticht
+        - Glücklich werd' ich nirgendwo, der Finger rutscht nach Mexiko
+        - Doch er versinkt im Ozean, Sehnsucht ist so grausam
+    - lines:
+        - Sehnsucht!
+        - Sehnsucht!
+        - Sehnsucht!
+        - Sehnsucht!
+        - Sehnsucht!
+        - Sehnsucht!
+    - lines:
+        - Sehnsucht versteckt sich wie ein Insekt
+        - Im Schlafe merkst du nicht, dass es dich sticht
+        - Glücklich werd' ich nirgendwo, der Finger rutscht nach Mexiko
+        - Doch er versinkt im Ozean, Sehnsucht ist so grausam
+    - lines:
+        - Sehnsucht!
+        - Sehnsucht!
+        - Sehnsucht!
+        - Sehnsucht!
+        - Sehnsucht!
+        - Sehnsucht!
+        - Sehnsucht!
+---

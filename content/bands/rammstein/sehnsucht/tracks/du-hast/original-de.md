@@ -1,0 +1,48 @@
+---
+lang: de
+role: original
+stanzas:
+    - lines:
+        - Du, du hast, du hast mich
+        - Du, du hast, du hast mich
+        - Du, du hast, du hast mich
+        - Du, du hast, du hast mich
+    - lines:
+        - Du, du hast, du hast mich, du hast mich
+        - Du hast mich gefragt, du hast mich gefragt
+        - Du hast mich gefragt und ich hab' nichts gesagt
+    - lines:
+        - Willst du bis der Tod euch scheidet
+        - Treu ihr sein für alle Tage?
+        - (Ja) Nein
+        - (Ja) Nein
+        - Willst du bis der Tod euch scheidet
+        - Treu ihr sein für alle Tage?
+        - (Ja) Nein
+        - (Ja) Nein
+    - lines:
+        - Du, du hast, du hast mich
+        - Du, du hast, du hast mich
+    - lines:
+        - Du, du hast, du hast mich, du hast mich
+        - Du hast mich gefragt, du hast mich gefragt
+        - Du hast mich gefragt und ich hab' nichts gesagt
+    - lines:
+        - Willst du bis der Tod euch scheidet
+        - Treu ihr sein für alle Tage?
+        - (Ja) Nein
+        - (Ja) Nein
+        - Willst du bis der Tod euch scheidet
+        - Treu ihr sein für alle Tage?
+        - (Ja) Nein
+        - (Ja) Nein
+    - lines:
+        - Willst du bis der Tod euch scheidet
+        - Treu ihr sein
+        - (Ja) Nein
+        - (Ja) Nein
+        - Willst du bis zum Tod der scheide
+        - Sie lieben auch in schlechten Tagen?
+        - (Ja) Nein
+        - (Ja) Nein
+---
